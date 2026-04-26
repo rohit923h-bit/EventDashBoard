@@ -1,0 +1,99 @@
+
+* {
+  font-family: Arial, sans-serif;
+}
+p{
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #d11d1d, #000000);
+  padding: 20px;
+}
+
+.title {
+  text-align: center;
+  color: white;
+  margin-bottom: 20px;
+
+}
+
+.container {
+  display: flex;
+  gap: 30px;
+  margin: 60px;
+ 
+}
+
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+   
+}
+.card1{
+    background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  width: 900px
+}
+
+.card h2 {
+  margin-bottom: 15px;
+}
+
+input, select, textarea {
+  width: 300px;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+textarea {
+  resize: none;
+  height: 80px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background: #f41010;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #000000;
+}
+
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #f1f2f6;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.empty {
+  color: gray;
+  text-align: center;
+}
+
+.actions{
+    width: 900px;
+    display:flex;
+    justify-content: space-around;
+    gap: 40px
+    
+}
